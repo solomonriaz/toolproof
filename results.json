@@ -1,0 +1,77 @@
+{
+  "correct_transcripts": 5000,
+  "false_alarms": 0,
+  "transcripts_per_second": 193,
+  "known": {
+    "cut_off": {
+      "made": 1000,
+      "found": 1000
+    },
+    "missing_argument": {
+      "made": 1000,
+      "found": 1000
+    },
+    "wrong_type": {
+      "made": 1000,
+      "found": 1000
+    },
+    "unknown_tool": {
+      "made": 1000,
+      "found": 1000
+    },
+    "repeated_id": {
+      "made": 965,
+      "found": 965
+    },
+    "lost_result": {
+      "made": 1000,
+      "found": 1000
+    },
+    "wrong_finish_reason": {
+      "made": 1000,
+      "found": 1000
+    },
+    "call_left_in_text": {
+      "made": 1000,
+      "found": 1000
+    }
+  },
+  "held_out": {
+    "number_as_text": {
+      "made": 844,
+      "found": 844
+    },
+    "encoded_twice": {
+      "made": 1000,
+      "found": 1000
+    },
+    "fenced": {
+      "made": 1000,
+      "found": 1000
+    },
+    "two_calls_in_one": {
+      "made": 1000,
+      "found": 1000
+    },
+    "invented_argument": {
+      "made": 1000,
+      "found": 491
+    },
+    "result_before_call": {
+      "made": 1000,
+      "found": 1000
+    },
+    "swapped_answers": {
+      "made": 944,
+      "found": 0
+    },
+    "wrong_but_valid": {
+      "made": 568,
+      "found": 0
+    },
+    "empty_arguments": {
+      "made": 1000,
+      "found": 1000
+    }
+  }
+}
