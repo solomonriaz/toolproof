@@ -2,9 +2,9 @@
 
 [![tests](https://github.com/solomonriaz/toolproof/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/toolproof/actions/workflows/tests.yml)
 
-Checks the tool calls in chat transcripts. It found every fault that leaves a
-trace, raised no false alarm in 5,000 correct transcripts, and the table below
-shows the two kinds of fault it can never see.
+Checks the tool calls in chat transcripts. It raised no false alarm in 5,000
+correct transcripts. It caught 6 of 9 new kinds of fault every time, and the table
+below shows the three it misses.
 
 ```
 $ toolproof transcripts.jsonl
