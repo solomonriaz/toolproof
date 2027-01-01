@@ -1,6 +1,6 @@
-# toolproof
+# tool-call-linter
 
-[![tests](https://github.com/solomonriaz/toolproof/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/toolproof/actions/workflows/tests.yml)
+[![tests](https://github.com/solomonriaz/tool-call-linter/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/tool-call-linter/actions/workflows/tests.yml)
 
 Checks the tool calls in chat transcripts. It raised no false alarm in 5,000
 correct transcripts. It caught 6 of 9 new kinds of fault every time, and the table
@@ -45,7 +45,7 @@ checked too.
 
 Finding faults I planted myself would prove little. So the rules were written with
 eight kinds of fault at hand and then frozen in
-[one commit](https://github.com/solomonriaz/toolproof/commits/main). After that I
+[one commit](https://github.com/solomonriaz/tool-call-linter/commits/main). After that I
 wrote nine new kinds and ran them once, up to 1,000 transcripts each. From
 `results.json`, written by `python benchmark.py`:
 
@@ -74,7 +74,7 @@ well formed. It does not mean that it is right.
 ## Run it
 
 ```bash
-pip install git+https://github.com/solomonriaz/toolproof
+pip install git+https://github.com/solomonriaz/tool-call-linter
 toolproof transcripts.jsonl          # exits with 1 if it finds a problem
 toolproof transcripts.jsonl --json   # one JSON object per problem
 ```
